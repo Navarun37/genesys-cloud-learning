@@ -4,6 +4,10 @@
 
 ## เปิดใช้
 
+https://navarun37.github.io/genesys-cloud-learning/
+
+หรือรันในเครื่อง
+
 ```bash
 python3 serve.py
 ```
